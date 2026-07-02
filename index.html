@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projeto HTML, CSS e JavaScript</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Meu Site Acessível</h1>
+    <nav>
+        <ul>
+            <li><a href="#inicio">Início</a></li>
+            <li><a href="#sobre">Sobre</a></li>
+            <li><a href="#contato">Contato</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+
+<section id="inicio">
+    <h2>Bem-vindo!</h2>
+    <p>Este site demonstra HTML semântico, CSS Flexbox e JavaScript.</p>
+
+    <button id="botaoCurtida" aria-label="Botão de curtidas">
+        👍 Curtir
+    </button>
+
+    <p>Quantidade de curtidas: <span id="contador">0</span></p>
+</section>
+
+<section id="sobre">
+    <h2>Mensagem</h2>
+
+    <button id="mostrarMensagem">
+        Mostrar mensagem
+    </button>
+
+    <p id="mensagem"></p>
+</section>
+
+</main>
+
+<footer>
+    <p>&copy; 2026 - Site Desenvolvido para Estudos</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
